@@ -1,0 +1,74 @@
+.home-container {
+  background-color: #ff4d33; 
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  font-family: 'Arial', sans-serif;
+  color: white;
+}
+
+.blue-stripe {
+  position: absolute;
+  left: 20%;
+  top: 0;
+  bottom: 0;
+  width: 15%;
+  background-color: #1a56be;
+  z-index: 1;
+}
+
+.home-content {
+  display: flex;
+  align-items: center;
+  z-index: 2;
+  gap: 50px;
+}
+
+.home-text {
+  max-width: 500px;
+}
+
+.home-title {
+  font-size: 5rem;
+  font-weight: 900;
+  margin: 0;
+  line-height: 1;
+}
+
+.home-subtitle {
+  font-size: 1.2rem;
+  margin-top: 10px;
+  font-weight: 300;
+}
+
+.home-actions {
+  margin-top: 30px;
+}
+
+.register-now-button {
+  background-color:#1a56be;
+  color: #efeef2;
+  padding: 12px 30px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.1rem;
+  transition: transform 0.2s, background-color 0.2s;
+  display: inline-block;
+}
+
+.register-now-button:hover {
+  transform: scale(1.05);
+  background-color:rgb(13, 13, 184);
+  color: #ff4d33;
+}
+
+.book-icon {
+  width: 320px;
+  height: auto;
+}
+

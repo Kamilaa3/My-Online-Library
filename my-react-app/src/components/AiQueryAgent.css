@@ -1,0 +1,334 @@
+/*
+:root {
+  --navy: #131049;
+  --orange: #ff6b35;
+  --font-serif: 'Georgia', serif;
+}
+
+.ai-agent {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+.subtitle {
+  color: var(--navy);
+  font-weight: bold;
+  opacity: 0.9;
+  margin-bottom: 25px;
+  font-size: 0.9rem;
+}
+
+.query-form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+  background: var(--navy);
+  padding: 1.5rem;
+  border-radius: 4px;
+  box-shadow: 10px 10px 0px rgba(0, 0, 0, 0.15);
+  border: 1px solid var(--orange);
+}
+
+.query-form input {
+  flex: 1;
+  padding: 12px;
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--orange);
+  border-radius: 2px;
+  color: white;
+  font-size: 1rem;
+}
+
+.query-form input:focus {
+  outline: none;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-color: white;
+}
+
+.query-form button {
+  padding: 10px 24px;
+  background-color: transparent;
+  color: var(--orange);
+  border: 1px solid var(--orange);
+  border-radius: 2px;
+  cursor: pointer;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.3s;
+}
+
+.query-form button:hover:not(:disabled) {
+  background-color: var(--orange);
+  color: var(--navy);
+}
+
+.query-form button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.examples {
+  font-size: 0.85rem;
+  color: var(--navy);
+  margin-bottom: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.examples strong {
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.examples button {
+  background: rgba(19, 16, 73, 0.1);
+  border: 1px solid var(--navy);
+  color: var(--navy);
+  padding: 5px 12px;
+  border-radius: 2px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.2s;
+}
+
+.examples button:hover {
+  background: var(--navy);
+  color: var(--orange);
+}
+
+.results h3 {
+  font-family: var(--font-serif);
+  color: var(--navy);
+  text-transform: uppercase;
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  background: var(--navy);
+  border: 1px solid var(--orange);
+  border-radius: 4px;
+  box-shadow: 10px 10px 0px rgba(0, 0, 0, 0.15);
+  margin-bottom: 20px;
+}
+
+.table-wrapper table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table-wrapper th {
+  background: transparent;
+  color: var(--orange);
+  text-transform: uppercase;
+  font-family: var(--font-serif);
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+  padding: 14px;
+  border-bottom: 2px solid var(--orange);
+  text-align: left;
+}
+
+.table-wrapper td {
+  padding: 14px;
+  border-bottom: 1px solid rgba(255, 107, 53, 0.2);
+  color: white;
+  font-size: 0.9rem;
+}
+
+.sql-container {
+  margin-top: 20px;
+  padding: 15px;
+  background: rgba(19, 16, 73, 0.8);
+  border-left: 5px solid var(--navy);
+  color: white;
+  border-radius: 2px;
+}
+
+.sql-label {
+  color: var(--orange);
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.sql-container code {
+  font-family: monospace;
+  word-break: break-all;
+  color: #fbbf24;
+}
+
+.error {
+  background: #fee2e2;
+  color: #991b1b;
+  padding: 15px;
+  border: 2px solid #991b1b;
+  border-radius: 2px;
+  margin-top: 20px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.no-results {
+  color: var(--navy);
+  font-weight: bold;
+  text-align: center;
+  padding: 20px;
+}
+
+*/
+
+:root {
+  --navy: #131049;
+  --orange: #ff6b35;
+  --font-serif: 'Georgia', serif;
+}
+
+.ai-agent {
+  max-width: 1000px;
+  margin: auto;
+  padding: 100px 20px 40px 20px; 
+}
+
+.subtitle {
+  color: var(--navy);
+  font-weight: bold;
+  opacity: 0.9;
+  margin-bottom: 25px;
+  font-size: 0.9rem;
+}
+
+.query-form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+  background: var(--navy);
+  padding: 1.5rem;
+  border-radius: 4px;
+  box-shadow: 10px 10px 0px rgba(0, 0, 0, 0.15);
+  border: 1px solid var(--orange);
+}
+
+.query-form input {
+  flex: 1;
+  padding: 12px;
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--orange);
+  border-radius: 2px;
+  color: white;
+  font-size: 1rem;
+}
+
+.query-form button {
+  padding: 10px 24px;
+  background-color: transparent;
+  color: var(--orange);
+  border: 1px solid var(--orange);
+  border-radius: 2px;
+  cursor: pointer;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.query-form button:hover:not(:disabled) {
+  background-color: var(--orange);
+  color: var(--navy);
+}
+
+.examples {
+  font-size: 0.85rem;
+  color: var(--navy);
+  margin-bottom: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.examples button {
+  background: rgba(19, 16, 73, 0.1);
+  border: 1px solid var(--navy);
+  color: var(--navy);
+  padding: 5px 12px;
+  border-radius: 2px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.examples button:hover {
+  background: var(--navy);
+  color: var(--orange);
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  background: var(--navy);
+  border: 1px solid var(--orange);
+  border-radius: 4px;
+  box-shadow: 10px 10px 0px rgba(0, 0, 0, 0.15);
+  margin-bottom: 20px;
+}
+
+.table-wrapper table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table-wrapper th {
+  color: var(--orange);
+  text-transform: uppercase;
+  font-family: var(--font-serif);
+  padding: 14px;
+  border-bottom: 2px solid var(--orange);
+  text-align: left;
+}
+
+.table-wrapper td {
+  padding: 14px;
+  border-bottom: 1px solid rgba(255, 107, 53, 0.2);
+  color: white;
+}
+
+
+.sql-container {
+  margin-top: 20px;
+  padding: 15px;
+  background: #0a082b; 
+  border: 1px dashed var(--orange);
+  border-radius: 4px;
+}
+
+.sql-label {
+  color: var(--orange);
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  display: block;
+  margin-bottom: 8px;
+  letter-spacing: 1px;
+}
+
+.sql-container code {
+  font-family: 'Courier New', monospace;
+  color: #fbbf24;
+  word-break: break-all;
+  font-size: 0.85rem;
+}
+
+.error {
+  background: #fee2e2;
+  color: #991b1b;
+  padding: 15px;
+  border: 2px solid #991b1b;
+  margin-top: 20px;
+  font-weight: bold;
+}
+  

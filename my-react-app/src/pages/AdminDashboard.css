@@ -1,0 +1,214 @@
+:root {
+  --navy: #131049;
+  --orange: #ff6b35;
+  --font-serif: 'Georgia', serif;
+}
+
+.admin-dashboard {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 100px 1.5rem 2rem 1.5rem;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+/*Header */
+.admin-dashboard h1 {
+  font-family: var(--font-serif);
+  margin-bottom: 2rem;
+  font-size: 3rem;
+  color: var(--navy);
+  text-shadow: 2px 2px 0px rgba(255, 255, 255, 0.5);
+  text-transform: uppercase;
+  letter-spacing: -1px;
+}
+
+.tabs {
+  display: flex;
+  gap: 10px;
+  border-bottom: 2px solid var(--navy);
+  margin-bottom: 2rem;
+}
+
+.tabs button {
+  padding: 0.8rem 1.5rem;
+  font-weight: bold;
+  cursor: pointer;
+  border: 1px solid var(--navy);
+  border-bottom: none;
+  background: rgba(19, 16, 73, 0.1);
+  color: var(--navy);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.2s;
+  border-radius: 4px 4px 0 0;
+}
+
+.tabs button.active {
+  background: var(--navy);
+  color: var(--orange);
+}
+
+.tabs button:not(.active):hover {
+  background: var(--orange);
+  color: var(--navy);
+}
+.admin-filters {
+  display: flex;
+  gap: 20px;
+  background: var(--navy);
+  padding: 1.5rem;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+  align-items: flex-end; 
+  border: 1px solid var(--orange);
+  box-shadow: 10px 10px 0px rgba(0, 0, 0, 0.1);
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.filter-group label {
+  color: var(--orange);
+  font-family: var(--font-serif);
+  font-size: 0.75rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.filter-group select {
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  border: 1px solid var(--orange);
+  padding: 0.5rem;
+  border-radius: 4px;
+  font-family: Arial, sans-serif;
+  outline: none;
+  cursor: pointer;
+  min-width: 150px;
+  transition: border-color 0.2s;
+}
+
+.filter-group select:focus {
+  border-color: white;
+}
+
+.filter-group select option {
+  background: var(--navy);
+  color: white;
+}
+
+.reset-btn {
+  background: transparent;
+  color: white;
+  border: 1px solid white;
+  padding: 0.5rem 1rem;
+  font-size: 0.7rem;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 4px;
+  height: fit-content;
+  transition: 0.2s;
+}
+
+.reset-btn:hover {
+  background: white;
+  color: var(--navy);
+}
+
+.table-container {
+  overflow-x: auto;
+  background: var(--navy);
+  box-shadow: 10px 10px 0px rgba(0, 0, 0, 0.15);
+  border-radius: 4px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  border: 1px solid var(--orange);
+}
+
+.table-container table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table-container th {
+  font-family: var(--font-serif);
+  color: var(--orange);
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+  padding: 1rem;
+  border-bottom: 2px solid var(--orange);
+  text-align: left;
+}
+
+.table-container td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid rgba(255, 107, 53, 0.2);
+  color: white;
+  font-size: 0.9rem;
+}
+/*Delete button*/
+.table-container button {
+  background: transparent;
+  color: var(--orange);
+  border: 1px solid var(--orange);
+  padding: 0.4rem 0.8rem;
+  cursor: pointer;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  transition: all 0.2s;
+}
+
+.table-container button:hover:not(:disabled) {
+  background: var(--orange);
+  color: var(--navy);
+}
+
+.table-container button:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.user-role-admin {
+  background-color: var(--orange);
+  color: var(--navy);
+  padding: 0.2rem 0.6rem;
+  border-radius: 2px;
+  font-size: 0.7rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.user-role-user {
+  border: 1px solid var(--orange);
+  color: var(--orange);
+  padding: 0.2rem 0.6rem;
+  border-radius: 2px;
+  font-size: 0.7rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.error-msg {
+  background: var(--navy);
+  color: var(--orange);
+  padding: 1rem;
+  border: 2px solid white;
+  display: inline-block;
+  margin: 2rem auto;
+}
+
+.loading-msg {
+  color: var(--navy);
+  font-family: var(--font-serif);
+  font-weight: bold;
+  font-size: 1.5rem;
+  text-align: center;
+}
